@@ -2,6 +2,8 @@
 
 An online pixel sprite editor for 16 × 16 px game tiles, with a 40 × 40 tile world to test your sprites in. 
 
+https://dontseyit.github.io/sprite-workshop/
+
 It's designed for scoped, personal use and not an alternative to Aseprite.
 
 - Draw sprites from 1 × 1 to 3 × 3 tiles, with up to 6 animation frames each
