@@ -1,37 +1,13 @@
-# Sprite workshop
+# Sprite Workshop
 
-A pixel sprite editor for 16 × 16 px game tiles, with a 40 × 40 tile world to test your sprites in. It runs entirely in the browser: no backend, no build step, no dependencies to install.
+An online pixel sprite editor for 16 × 16 px game tiles, with a 40 × 40 tile world to test your sprites in. 
+
+It's designed for scoped, personal use and not an alternative to Aseprite.
 
 - Draw sprites from 1 × 1 to 3 × 3 tiles, with up to 6 animation frames each
 - Keep several 24-colour palettes per set and swap between them
 - Build a map and walk around it with the animations playing
 - Import and export sprite sheets, palettes and whole sets
-
-Made for desktop and tablet, including Apple Pencil.
-
-## Deploy to GitHub Pages
-
-1. Create an empty repository on GitHub, without a README, licence or .gitignore.
-2. In this folder, run the following with your own user and repository name:
-
-   ```sh
-   git remote add origin https://github.com/YOUR-USER/YOUR-REPO.git
-   git push -u origin main
-   ```
-
-3. On GitHub, open **Settings > Pages**. Under **Build and deployment**, choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
-
-The site appears at `https://YOUR-USER.github.io/YOUR-REPO/` after a minute or so. Every later push to `main` updates it.
-
-## Run it locally
-
-Open `index.html` in a browser, or serve the folder:
-
-```sh
-python3 -m http.server 8000
-```
-
-## Your work is stored in the browser
 
 Sets are saved in the browser's local storage for the site's address. They don't sync between devices, and clearing site data removes them. Use **Export > Editable set** for backups and to move work to another device or address.
 
